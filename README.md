@@ -7,6 +7,7 @@
 *Not just a theme. A complete storefront, admin control center, CMS, analytics and server monitoring platform — installed on your own server, powered by your own PostgreSQL, connected to your own Tebex store.*
 
 **🚀 LIVE DEMO → https://bluenode-infinity-demo.vercel.app**
+**🚀 DISCORD LINK → https://discord.com/invite/m2heedjMZf**
 
 *(Demo environment — sample data, live payments disabled.)*
 
